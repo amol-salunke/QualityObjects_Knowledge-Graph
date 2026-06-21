@@ -1,0 +1,11 @@
+Name,Description,Type
+Car Air filtration System,,ControlPlan
+Aluminum Tubing processing,,Operation
+Rubber Hump Manufacturing,,Operation
+Elbow processing,,Operation
+Rubber valve processing,,Operation
+Inspect-Inner diameter,,InspectionDefinition
+Inspect-Outer Ring Diameter,,InspectionDefinition
+Inspect-Rubber molding Temp,,InspectionDefinition
+Inspect-Hump Size,,InspectionDefinition
+Inspect-Diameter testing,,InspectionDefinition

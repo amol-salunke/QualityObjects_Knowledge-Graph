@@ -1,0 +1,10 @@
+Primary Node,Relation Type,Secondary Node
+Car Air filtration System,ChildOperation,Aluminum Tubing processing
+Car Air filtration System,ChildOperation,Rubber Hump Manufacturing
+Car Air filtration System,ChildOperation,Elbow processing
+Car Air filtration System,ChildOperation,Rubber valve processing
+Aluminum Tubing processing,ChildInspectionDefinition,Inspect-Inner diameter
+Rubber Hump Manufacturing,ChildInspectionDefinition,Inspect-Outer Ring Diameter
+Elbow processing,ChildInspectionDefinition,Inspect-Rubber molding Temp
+Rubber valve processing,ChildInspectionDefinition,Inspect-Hump Size
+Rubber Hump Manufacturing,ChildInspectionDefinition,Inspect-Diameter testing
